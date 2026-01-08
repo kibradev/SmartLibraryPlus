@@ -1,0 +1,9 @@
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/app/Main.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/dao/BookDao.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/dao/LoanDao.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/dao/StudentDao.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/entity/Book.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/entity/BookStatus.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/entity/Loan.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/entity/Student.java
+/Users/emirkibra/Desktop/SmartLibraryPlus/src/main/java/smartlibraryplus/util/HibernateUtil.java
